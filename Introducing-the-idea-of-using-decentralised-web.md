@@ -1,3 +1,17 @@
+## Idea 
+
+A lot of users on the internet complain about the misinformation, social media has failed in employing machine based text labelling services to identify correct information. This leads to social implication. The idea of finding what is true in such large set of producers is daunting and seems impossible , right now social media platforms are facing the “bias” problem. Machine tendency to label information towards a group of people or exlcuding a group and identifyin it incorrect.
+
+### What is incorrect/false/bias content?
+
+A social media user creating content that is non-factual and has no background, it could be a group based bias or an understanding that no one would question. Like saying full moon has effect on human body. (There is no correct science behind that). Another example of a bias is like promoting content that has a bias towards a group or an idea.
+
+The current approach on social media is that with a minimum cost you could produce any arbitary meaningless content or like above. The last decade has experimented a different approach of social media.
+
+The document refers to the idea that how can we introduce a platform that let content creator starting from text to monetize the data they produce by cross selling data to each other.
+
+The marketplace will begin by using an existing platform , we could lightning for this case a protocol that is based on Bitcoin blockchain.
+
 The aim of the document is to highlight how we can use tools like IPFS, git,nextJS to build a content space for content creators to contribute and carry value out of the content.
 
 The problem space we are focusing on is the lack of motivation for content creators in the domain space of Financial Technology, Climate Change, Data, AI, Tech Governance, Health. Right now in the age of misinformation where the size of information is increasingly small with attention span reducing to effect that there are social implications of those who represent the information. We want to bring this social experiment where users are incentivized to create content. 
