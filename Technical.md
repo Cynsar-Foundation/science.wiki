@@ -1,13 +1,13 @@
 ## Terms 
 
-- IPFS
+- NOSTR
 - DHT
 - Git
 - Git CI and CD
 
 ## Hosting 
 
-We intend to host the solution on IPFS or peer-to-peer managed file storage.
+We intend to host the solution on peer-to-peer managed file storage.
 
 ## Use of Git 
 
@@ -15,11 +15,11 @@ Git could be used to host the code and once the code has been pushed a pipeline 
 
 ## Gateway 
 
-The use of gateway is to have a DNS service like cynsar.science 
+The use of gateway is to have a DNS service like cynsar.science or relayers like hosted one
 
 ## Payments 
 
-Using multi-sig wallets in the initial phase or payout keys that are connected with the content creator or maybe direct payout. We could use a small smart contract.
+Using multi-sig wallets in the initial phase or payout keys that are connected with the content creator or maybe direct payout. 
 
 Recording payments via stripe in case of CC 
 
